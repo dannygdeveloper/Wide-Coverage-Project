@@ -1,0 +1,142 @@
+* {
+    font-family: "DM Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body {
+    width: 100vw;
+    height: 100vh;
+}
+.header1 {
+    width: 100vw;
+    margin-top: 5px;
+}
+
+.link-header {
+    color: #17233D;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 47px 0px 741px 42px ;
+    cursor: pointer;
+}
+
+.button1 {
+    background-color: #6FBF44;
+    border: 2px solid #4CB538;
+    margin-left: 32px;
+    width: 100px;
+    height: 50px;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+
+.img1 {
+    display: inline-block;
+}
+
+img {
+    width: 595.18px;
+    height: 500px;
+    margin-left: 47px;
+    margin-top: 77px;
+}
+
+.body1 {
+    display: inline-block;
+    width: 500px;
+    height: 1000px;
+    margin-left: 55px;
+    margin-top: 100px;
+   
+}
+h1 {
+    color: #161A49;
+    font-size: 62px;
+    font-weight: 700;
+}
+
+p {
+    color: #4B505A;
+    font-size: 18px;
+    font-weight: 400;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin-top: 57px;
+    margin-bottom: 57px;
+    width: 350px;
+}
+
+.link1 {
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 950px){
+
+    main {
+  display: flex;
+  flex-direction: column-reverse;
+  width: 100vw;
+  height: 100vh;
+}
+
+.body1 {
+    width: 100vw;
+    height: 50%;
+}
+
+.link-header {
+    display: none;
+    
+}
+
+.img1 {
+    width: 100vw;
+    height: auto;
+} 
+
+.button1 {
+    width: 91px;
+    height: 31px;
+    font-size: 12px;
+    margin-left: 284px;
+    margin-top: 17px;
+
+}
+
+h1 {
+    font-size: 30px;
+    line-height: 30px;
+    width: 278px;
+    text-align: center;
+    margin-top: 0%;
+    margin-left: 18px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 33px;
+    height: 165px;
+    width: 304px;
+    text-align: center;
+    margin: 29px 14px;
+}
+
+.link1 {
+    margin: 26px 96px 59px 96px;
+    display: block;
+    font-size: 18px;
+    height: 27px;
+    
+}
+
+ img {
+    width: 312px;
+    height: 288px;
+    margin: 59px 50px 22px 50px;
+} 
+}
